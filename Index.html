@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Letter</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #ffffff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  animation: fadeIn 1.5s ease;
+}
+
+h1 {
+  color: #ff4d88;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.footer {
+  margin-top: 20px;
+  font-style: italic;
+  color: #888;
+}
+
+.heart {
+  font-size: 24px;
+  animation: beat 1s infinite;
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.yes {
+  background-color: #ff4d88;
+  color: white;
+}
+
+.yes:hover {
+  transform: scale(1.1);
+}
+
+.no {
+  background-color: #ccc;
+}
+
+@keyframes beat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+  </style>
+</head>
+<body><div class="card">
+  <h1>💌 A Little Something For You</h1>
+  <p>
+    Hi, gusto ko lang maging honest sa’yo. At alam ko na alam mo na siguro na may gusto ako sa’yo dahil kila Kuya Toper, haha.<br><br>Sa totoo lang, matagal na akong may gusto sa’yo—hindi ko lang masabi dati dahil natatakot ako. Pero ngayon, tanggap ko na kung ano man ang magiging resulta nito.<br><br>
+
+Gusto ko lang sanang itanong sa’yo kung may chance ba ako, at kung pwede ba kitang ipag-pray.<br>
+Handa akong maghintay, kahit gaano pa katagal.<br><br>
+
+Wala naman akong hinihinging kapalit, gusto ko lang maging totoo sa nararamdaman ko. Sana okay lang sa’yo na malaman mo ‘to. 🙂
+
+  </p>  <div class="buttons">
+    <button class="yes" onclick="yesClicked()">Yes 💖</button>
+    <button class="no" onmouseover="moveNo(this)">No 😅</button>
+  </div>  <div class="footer">
+    — From someone who truly cares <span class="heart">❤️</span>
+  </div>
+</div><script>
+  function yesClicked() {
+    alert("Yay!! Thank you 💖");
+  }
+
+  function moveNo(button) {
+    const x = Math.random() * (window.innerWidth - button.offsetWidth);
+    const y = Math.random() * (window.innerHeight - button.offsetHeight);
+    button.style.position = "absolute";
+    button.style.left = x + "px";
+    button.style.top = y + "px";
+  }
+</script></body>
+</html>
